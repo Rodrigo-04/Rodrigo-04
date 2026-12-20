@@ -1,5 +1,5 @@
 <div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&reversal=false&text=Rodrigo%20Martin&fontSize=40&fontColor=FFFFFF&fontAlign=50&fontAlignY=30&stroke=-&desc=Engenheiro%20de%20Sotware&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=093B0F"  />
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&reversal=false&text=Rodrigo%20Martin&fontSize=40&fontColor=FFFFFF&fontAlign=50&fontAlignY=30&stroke=-&desc=Engenheiro%20de%20Software&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=093B0F"  />
 </div>
 
 <h2 data-importer="text" align="left">Formação:</h2>
